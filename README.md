@@ -14,6 +14,6 @@
 ## Hướng dẫn cài đặt và chạy
 1. Clone repository:
    ```bash
-   git clone <link-repository-cua-ban>
+   git clone <anhducyds.github.io>
    ```
 2. Cài đặt thư viện phụ thuộc và chạy ứng dụng theo hướng dẫn của dự án.
